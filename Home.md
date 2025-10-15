@@ -22,10 +22,10 @@ It automates configuration, auditing, and reporting for key defensive tools.
 ➡️ Start here: [⚡ Quick Start](Quick-Start)  
 Then explore:
 
-- [🔒 Security Verification, Falco & TUI](Security-Verification,-Falco-Setup-&-TUI)
-- [🖥️ GUI Dashboard (Qt)](GUI-Dashboard-(Qt))
-- [🛡️ Hardening Guide](Hardening-Guide)
-- [🧰 CLI & Script Reference](CLI-&-Script-Reference)
+- [🔒 Security Verification, Falco & TUI](https://github.com/astrapi69/linux-setup/wiki/Security-Verification)
+- [🖥️ GUI Dashboard (Qt)](https://github.com/astrapi69/linux-setup/wiki/GUI-Dashboard-(Qt))
+- [🛡️ Hardening Guide](https://github.com/astrapi69/linux-setup/wiki/Hardening-Guide)
+- [🧰 CLI & Script Reference](https://github.com/astrapi69/linux-setup/wiki/CLI-&-Script-Reference)
 - [❓ FAQ & Troubleshooting](FAQ-&-Troubleshooting)
 - [💡 Contributing](Contributing)
 
