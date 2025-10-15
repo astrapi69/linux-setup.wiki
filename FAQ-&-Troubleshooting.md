@@ -92,3 +92,18 @@ jq -r '.summary' /tmp/linux_setup_security_report.json > ~/linux-setup-report/la
 ```
 
 ---
+
+### 🗂️ Report saved under /root instead of ~/linux-setup-report
+
+**Old behavior:**  
+When running `provision-security.sh` via `sudo`, the report was written to `/root/linux-setup-report/latest.md`.
+
+**Now:**  
+The script detects the invoking user (`$SUDO_USER`) and automatically saves  
+the report under `~/linux-setup-report/latest.md`, ensuring the normal user can open it directly.
+
+💡 If you updated from an older version, just re-run:
+```bash
+sudo bash scripts/provision-security.sh
+xdg-open ~/linux-setup-report/latest.md
+````
