@@ -48,6 +48,8 @@ Or check the JSON result (for automation or CI):
 cat /var/log/linux-setup/provision-security_*.json | jq .
 ```
 
+> 🆕 If your report opens to `/root/...`, update to the latest version — reports now save automatically to your own home folder.
+
 ---
 
 ## 🧭 Step 4 — Manage & Verify
