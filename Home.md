@@ -1,14 +1,40 @@
 # 🛡️ Linux Setup – Secure by Default
 
-`linux-setup` is a **one-command security hardening tool** for Linux desktops and servers. It:
+> **Mission:** Bring enterprise-grade Linux security to every desktop, with one command.
 
-- Installs and configures essential security tools (UFW, Fail2ban, Lynis, auditd, Falco)
-- Generates clear, human-readable reports with **next-step guidance**
-- Offers a **GUI dashboard** to view findings and apply fixes safely
-- Supports **scheduled audits** and **rollback-safe changes**
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Built with Python](https://img.shields.io/badge/Python-3.11+-yellow)](#)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](Contributing)
 
-## 🚀 Quick Start
-```bash
-git clone https://github.com/astrapi69/linux-setup.git
-cd linux-setup
-sudo bash scripts/provision-security.sh
+`linux-setup` is a **modular security-hardening tool** for Linux desktops and servers.  
+It automates configuration, auditing, and reporting for key defensive tools.
+
+### ✳️ Features
+- 🔒 **Hardens**: UFW, Fail2ban, Lynis, auditd, Falco  
+- 🧠 **Analyzes** system with actionable guidance  
+- 🖥️ **GUI Dashboard** for live findings and fixes  
+- 📅 **Scheduled audits** + rollback protection  
+- 🧰 **CLI/TUI tools** for offline or headless systems  
+
+---
+
+## 🧭 Navigation
+➡️ Start here: [⚡ Quick Start](Quick-Start)  
+Then explore:
+
+- [🔒 Security Verification, Falco & TUI](Security-Verification,-Falco-Setup-&-TUI)
+- [🖥️ GUI Dashboard (Qt)](GUI-Dashboard-(Qt))
+- [🛡️ Hardening Guide](Hardening-Guide)
+- [🧰 CLI & Script Reference](CLI-&-Script-Reference)
+- [❓ FAQ & Troubleshooting](FAQ-&-Troubleshooting)
+- [💡 Contributing](Contributing)
+
+```mermaid
+flowchart TD
+    subgraph User
+    CLI --> Backend
+    GUI --> Backend
+    end
+    Backend -->|D-Bus| Daemon
+    Daemon --> SystemTools[UFW / Fail2ban / Lynis / auditd]
+```
