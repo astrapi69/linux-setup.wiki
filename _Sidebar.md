@@ -1,7 +1,7 @@
 ## 🧭 Navigation
 
 - [🏠 Home](https://github.com/astrapi69/linux-setup/wiki)
-- [⚡ Quick Start](Quick-Start)
+- [⚡ Quick Start](https://github.com/astrapi69/linux-setup/wiki/Quick-Start)
 - [🔒 Security Verification, Falco & TUI](https://github.com/astrapi69/linux-setup/wiki/Security-Verification)
 - [🛡️ Hardening Guide](Hardening-Guide)
 - [🧰 CLI & Script Reference](CLI-&-Script-Reference)
