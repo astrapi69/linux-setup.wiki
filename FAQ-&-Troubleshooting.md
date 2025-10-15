@@ -1,27 +1,39 @@
+# ❓ FAQ & Troubleshooting
 
-You can keep your current version but add:
+You can extend this section with advanced debugging commands and common issues.
 
-* **Systemd debugging**
-    
-    ```bash
-    sudo journalctl -u security-check.service -b
-    ```
-    
-* **D-Bus introspection**
-    
-    ```bash
-    busctl introspect org.astrapi.LinuxSetup1 /org/astrapi/LinuxSetup1
-    ```
-    
-## ❌ “latest.md not found” when opening the report
+---
 
-When you run
+### 🧩 Systemd Debugging
+
+Check logs for the daily security job:
+
+```bash
+sudo journalctl -u security-check.service -b
+```
+
+---
+
+### 🧠 D-Bus Introspection
+
+Inspect the D-Bus interface used by the GUI and backend:
+
+```bash
+busctl tree org.astrapi.LinuxSetup1
+busctl introspect org.astrapi.LinuxSetup1 /org/astrapi/LinuxSetup1
+```
+
+---
+
+### ❌ “latest.md not found” when opening the report
+
+When running:
 
 ```bash
 xdg-open ~/linux-setup-report/latest.md
 ```
 
-and see an error like:
+you may see:
 
 ```
 gio: file:///home/astrapi69/linux-setup-report/latest.md:
@@ -29,9 +41,9 @@ Fehler beim Holen der Informationen für Datei ...
 Datei oder Verzeichnis nicht gefunden
 ```
 
-it simply means the **first report hasn’t been generated yet**.
+This simply means the **first report has not been generated yet**.
 
-### ✅ Fix
+#### ✅ Fix
 
 1. **Run the initial provisioning or audit**
 
@@ -40,7 +52,7 @@ it simply means the **first report hasn’t been generated yet**.
    sudo bash scripts/provision-security.sh
    ```
 
-   This performs the first audit, installs required tools,
+   This installs all required tools, performs the first audit,
    and generates `~/linux-setup-report/latest.md`.
 
 2. **Verify the file now exists**
@@ -63,19 +75,20 @@ it simply means the **first report hasn’t been generated yet**.
    ```
 
 4. **Still empty?**
-   Check the logs instead:
+   Check the logs directly:
 
    ```bash
    ls -lt /var/log/linux-setup/ | head
    sudo tail -n 50 /var/log/linux-setup/security_check_*.log
    ```
 
-### 💡 Tip
+#### 💡 Tip
 
-You can always force a standalone audit and create a new report manually:
+To generate a report manually without re-running the full setup:
 
 ```bash
 sudo bash scripts/verify-security-json.sh
 jq -r '.summary' /tmp/linux_setup_security_report.json > ~/linux-setup-report/latest.md
 ```
 
+---
