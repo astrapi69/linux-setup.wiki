@@ -75,8 +75,8 @@ python gui/app.py
 You now have a **secure, auditable, and monitored Linux system** — hardened by default, verified daily.
 Continue with:
 
-* [🛡️ Hardening Guide](Hardening-Guide) — What gets configured
-* [🔒 Security Verification, Falco & TUI](Security-Verification) — Detailed usage
-* [🖥️ GUI Dashboard (Qt)](GUI-Dashboard-%28Qt%29) — Visual control
+* [🛡️ Hardening Guide](https://github.com/astrapi69/linux-setup/wiki/Hardening-Guide) — What gets configured
+* [🔒 Security Verification, Falco & TUI](https://github.com/astrapi69/linux-setup/wiki/Security-Verification) — Detailed usage
+* [🖥️ GUI Dashboard (Qt)](https://github.com/astrapi69/linux-setup/wiki/GUI-Dashboard-(Qt)) — Visual control
 
 ---
