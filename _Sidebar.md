@@ -4,7 +4,7 @@
 - [⚡ Quick Start](https://github.com/astrapi69/linux-setup/wiki/Quick-Start)
 - [🔒 Security Verification, Falco & TUI](https://github.com/astrapi69/linux-setup/wiki/Security-Verification)
 - [🛡️ Hardening Guide](https://github.com/astrapi69/linux-setup/wiki/Hardening-Guide)
-- [🧰 CLI & Script Reference](CLI-&-Script-Reference)
+- [🧰 CLI & Script Reference](https://github.com/astrapi69/linux-setup/wiki/CLI-&-Script-Reference)
 - [🖥️ GUI Dashboard (Qt)](GUI-Dashboard-(Qt))
 - [⚙️ Configuration & Profiles](Configuration-&-Profiles)
 - [📅 Scheduling & Automation](Scheduling-&-Automation)
