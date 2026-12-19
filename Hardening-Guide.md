@@ -8,7 +8,7 @@
 ## 🧱 Fail2ban
 - Monitors `/var/log/auth.log`
 - Jail: `/etc/fail2ban/jail.d/linux-setup.local`
-- Ban policy: 5 failed logins → 10-minute ban
+- Ban policy: default bantime 1h / maxretry 5; sshd jail bantime 24h / maxretry 3
 
 ## 🔍 Auditd
 - Rule source: `security/config/audit.rules`

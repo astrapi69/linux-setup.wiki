@@ -20,6 +20,8 @@ sudo bash scripts/provision-security.sh audit --profile desktop --quick
 sudo bash scripts/provision-security.sh harden --profile server
 ```
 
+> ⚠️ `audit` currently runs the full hardening provisioning (packages, UFW, timers) as well as the read-only Lynis audit. Use `harden` for explicit hardening. A truly read-only audit mode is tracked in issue #5.
+
 JSON Output
 -----------
 

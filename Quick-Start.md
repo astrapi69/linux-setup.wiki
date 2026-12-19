@@ -27,8 +27,9 @@ It automatically sets up:
 * 🚫 **Fail2ban** — Blocks SSH brute-force attempts
 * 🧠 **Lynis, RKHunter, Chkrootkit** — System audit & malware checks
 * 🧾 **auditd** — Kernel-level audit logging
-* 🦅 **Falco** *(if available)* — Runtime intrusion detection
 * ⏱️ **Systemd timer** — Daily verification at 07:00
+
+> ⚠️ Currently apt-based only (Debian, Ubuntu). Arch/Manjaro, Fedora and openSUSE are listed in the wiki but the provisioner is not yet ported to them.
 
 All actions are logged under `/var/log/linux-setup/`.
 
@@ -65,10 +66,13 @@ bash scripts/linux-setup-ui.sh
 ### 🔹 GUI Dashboard
 
 ```bash
-python gui/app.py
+poetry install --with gui
+poetry run linux-setup-gui
 ```
 
-→ Visualize findings and apply safe fixes (requires PySide6).
+→ Visualize findings and apply safe fixes (requires PySide6, Python 3.9–3.13).
+
+> ⚠️ `python gui/app.py` does not work directly because the package uses relative imports. Use the Poetry entry point above.
 
 ---
 
