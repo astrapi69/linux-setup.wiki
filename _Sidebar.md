@@ -1,3 +1,5 @@
+> ⚠️ **Moved:** this wiki is archived. Docs now live in [`docs/wiki/`](https://github.com/astrapi69/linux-setup/tree/develop/docs/wiki) in the main repo.
+
 ## 🧭 Navigation
 
 ### 🚀 Getting Started

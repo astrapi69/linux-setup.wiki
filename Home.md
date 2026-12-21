@@ -1,3 +1,5 @@
+> ⚠️ **This wiki has moved.** All documentation now lives in the main repository under [`docs/wiki/`](https://github.com/astrapi69/linux-setup/tree/develop/docs/wiki). This wiki is no longer maintained; please use the in-repo docs and update them via pull requests.
+
 # 🛡️ Linux Setup – Secure by Default
 
 > **Mission:** Bring enterprise-grade Linux security to every desktop, with one command.
